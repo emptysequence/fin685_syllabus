@@ -59,7 +59,7 @@ embed_youtube("EFwYLvit9Rs")
 
 -  The D2L discussion boards should generally be used for any course questions.  Only use email for questions that contain personal information.
 
--  I will post office hours on request. Usually I will try and find a time that works for the most number of students.  However, since this an asynchronous course with no set meeting time, my times for office hours may not match your schedule.  In this case we will not meet.  Note, also I do not schedule one-on-one meetings---there is not enough time in the week.  The bottom line is that you signed up for an asynchronous course, the **definition of which is we do not meet**.  If you think you *must* meet to complete this course, you should take it in a synchronous modality. 
+-  I will post office hours on request. Usually I will try and find a time that works for the most number of students.  However, since this an asynchronous course with no set meeting time, my times for office hours may not match your schedule.  In this case we will not meet.  Note, also I do not schedule one-on-one meetings; there is not enough time in the week.  The bottom line is that you signed up for an asynchronous course, the **definition of which is we do not meet**.  If you think you *must* meet to complete this course, you should take it in a synchronous modality.
 
 ## Academic Honesty Policy
 
@@ -67,11 +67,11 @@ Academic dishonesty will not be tolerated in this class. Cheating on quizzes, ex
 
 ## Course Policy Generative Artificial Intelligence (AI) {#aipolicy}
 
-You may use generative AI (ChatGPT, Claude, and similar tools) in this course however you find it useful---to find a topic, identify papers to cite, draft and edit text, debug code, make charts, or criticize your own work.  I am not going to police which tool you typed into.
+You may use generative AI (ChatGPT, Claude, and similar tools) in this course however you find it useful: to find a topic, identify papers to cite, draft and edit text, debug code, make charts, or criticize your own work.  I am not going to police which tool you typed into.
 
-There is one condition, and it covers everything: **you are responsible for what you hand in.**  Submitting it makes it yours.  If your paper states a fact, that fact must be true.  If it cites a source, that source must exist and must actually say what you claim it says.  If it reports an empirical result, that result must come from real data that you analyzed, and you must be able to explain how.  "The AI wrote that part" is not a defense---it is a description of how the error got in, not an excuse for it.  Fabricated citations, invented data, and results you cannot reproduce are academic dishonesty under the policy above no matter what produced them.
+There is one condition, and it covers everything: **you are responsible for what you hand in.**  Submitting it makes it yours.  If your paper states a fact, that fact must be true.  If it cites a source, that source must exist and must actually say what you claim it says.  If it reports an empirical result, that result must come from real data that you analyzed, and you must be able to explain how.  "The AI wrote that part" is not a defense; it is a description of how the error got in, not an excuse for it.  Fabricated citations, invented data, and empirical results that you knowingly fabricate or misrepresent are academic dishonesty under the policy above no matter what produced them.
 
-Two practical consequences.  First, check every reference an LLM hands you.  Fabricated citations remain common, they are trivially easy for me to catch, and they are the single most frequent way students get themselves in trouble with these tools.  Second, be prepared to explain any part of your paper---your data, your methods, and why you made the choices you made.  If you cannot explain your own analysis, that will be apparent, and it will cost you regardless of how the text reads.
+Two practical consequences.  First, check every reference an LLM hands you.  Fabricated citations remain common, they are trivially easy for me to catch, and they are the single most frequent way students get themselves in trouble with these tools.  Second, be prepared to explain any part of your paper: your data, your methods, and why you made the choices you made.  If you cannot explain your own analysis, that will be apparent, and it will cost you regardless of how the text reads.
 
 ## Online Office Hours
 
@@ -111,7 +111,7 @@ From the [Course Catalog](https://webapp.sunypoly.edu/grad-catalog-2017-2018/cou
     + [Black, F., "The Dividend Puzzle", The Journal of Portfolio Management, (Dec 1996): 8-12.](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C33&q=fischer+black+dividend+puzzle&btnG=)
     <!-- + Miller, M. and K. Rock, "Dividend Policy Under Asymmetric Information," Journal of Finance, September 1985, 40, 1031-1051.  -->
 -  The Market for Corporate Control
-    + [Size, ownership and the market for corporate control---Robinson, David T., J. Corporate Finance 2009](https://scholar.google.com/scholar?cluster=15125525938602773027&hl=en&as_sdt=0,33)
+    + [Size, ownership and the market for corporate control: Robinson, David T., J. Corporate Finance 2009](https://scholar.google.com/scholar?cluster=15125525938602773027&hl=en&as_sdt=0,33)
     + IPOs/SEOs
       - [A review of IPO activity, pricing, and allocations](https://www.nber.org/papers/w8805.pdf)
       - [Why has IPO underpricing changes over time?](https://scholar.google.com/scholar?cluster=2692753777902135925&hl=en&as_sdt=0,33)
@@ -174,15 +174,15 @@ To earn your research paper summary posts you must:
 
 When I first wrote this section, the interesting question was whether Accounting and Finance firms would really invest in AI.  The McKinsey papers linked above answered that: they did, heavily, and I wrote that we would "find out in 10 years or so" whether it paid off.  Some of those ten years have now passed, so your job is easier and harder than it was.  Easier, because you can look at what actually happened.  Harder, because "AI is going to be big" is no longer an observation worth posting.
 
-One distinction to keep straight.  The McKinsey papers describe *predictive* machine learning: models trained on tabular data to score a loan, flag a fraudulent transaction, or forecast a quantity.  That is a different technology from the *generative* models (LLMs) that arrived after those papers were written.  They fail in different ways---a credit model fails by being subtly biased on data you did not examine; an LLM fails by producing fluent text that is wrong.  Firms deploy both, and conflating them is the most common mistake in these discussions.
+One distinction to keep straight.  The McKinsey papers describe *predictive* machine learning: models trained on tabular data to score a loan, flag a fraudulent transaction, or forecast a quantity.  That is a different technology from the *generative* models (LLMs) that arrived after those papers were written.  They fail in different ways: a credit model fails by being subtly biased on data you did not examine; an LLM fails by producing fluent text that is wrong.  Firms deploy both, and conflating them is the most common mistake in these discussions.
 
 Read/skim the linked material and make a post to the AI/ML discussion board.  Imagine you are in a department meeting and someone asks what you think.  Some directions you could take:
 
 -  Pick one application from the McKinsey papers and assess how it turned out.  Did the predicted value materialize?  What is the evidence?
 -  Where has adoption been *slower* than predicted, and why?  Slow adoption is usually more informative than fast adoption.
--  What regulatory constraints bind?  Creditworthiness assessment is classified high-risk under the EU AI Act; CFPB Circular 2023-03 requires lenders to give specific adverse-action reasons even when the underlying model is opaque.  Does that change what is worth building?
+-  What regulatory constraints bind?  Creditworthiness assessment is classified high-risk under the EU AI Act; in 2023, CFPB Circular 2023-03 stated that lenders must give specific adverse-action reasons even when the underlying model is opaque.  Does that change what is worth building?
 -  Where is AI/ML showing up in Accounting and Finance *research* rather than practice?  See [Gu, Kelly and Xiu (2020), "Empirical Asset Pricing via Machine Learning," Review of Financial Studies, 33(5), 2223-2273.](https://scholar.google.com/scholar?q=%22Empirical+Asset+Pricing+via+Machine+Learning%22).  Are the results credible, or is this overfitting with better marketing?
--  Describe a task where you used an AI tool and it did **not** work, and diagnose why.  I am more interested in the failure modes than the successes---everyone has the successes.
+-  Describe a task where you used an AI tool and it did **not** work, and diagnose why.  I am more interested in the failure modes than the successes; everyone has the successes.
 
 ## Research Paper
 
@@ -282,26 +282,26 @@ Regarding the abstract:
 
 ### Important Note on AI Use
 
-LLMs such as ChatGPT and Claude are good at writing sections of research papers, and---unlike when I first wrote this note---they can now run an empirical analysis too.  You may use them.  See the [course AI policy](#aipolicy) above for the terms, which are short: you are responsible for what you hand in.
+LLMs such as ChatGPT and Claude are good at writing sections of research papers, and they can now run an empirical analysis too, unlike when I first wrote this note.  You may use them.  See the [course AI policy](#aipolicy) above for the terms, which are short: you are responsible for what you hand in.
 
-What that means for this assignment specifically.  The original contribution has to be yours---the question you ask, the data you assemble, and the judgment about what the results mean.  An LLM will happily generate a plausible-sounding paper about a question nobody needs answered, using data it did not check, and it will read fine.  That is the failure mode to watch for in your own work, and it is also why I ask you to explain your methods rather than just report them.
+What that means for this assignment specifically.  The original contribution has to be yours: the question you ask, the data you assemble, and the judgment about what the results mean.  An LLM will happily generate a plausible-sounding paper about a question nobody needs answered, using data it did not check, and it will read fine.  That is the failure mode to watch for in your own work, and it is also why I ask you to explain your methods rather than just report them.
 
 #### Declaring Your AI Use
 
-Your paper must include a short **Declaration of AI Use**, placed at the end of the manuscript immediately *before* the reference list.  A few sentences is plenty.  Name the tools you used and what you used them for---for example: "ChatGPT was used to draft and revise portions of the introduction and literature review.  Claude was used to debug the R code that produces Tables 2 and 3.  All results were checked by the author against the source data."  If you did not use AI at all, say that instead.
+Your paper must include a short **Declaration of AI Use**, placed at the end of the manuscript immediately *before* the reference list.  A few sentences is plenty.  Name the tools you used and what you used them for.  For example: "ChatGPT was used to draft and revise portions of the introduction and literature review.  Claude was used to debug the R code that produces Tables 2 and 3.  All results were checked by the author against the source data."  If you did not use AI at all, say that instead.
 
-This is required because it is what journals now require.  Elsevier---the publisher of *Finance Research Letters*, whose author guidelines you are following above---asks for a declaration of generative AI use in the writing process on every submission, in that position in the manuscript.  Check the current [guide for authors](https://www.elsevier.com/journals/finance-research-letters/1544-6123/guide-for-authors) for the exact current wording, as the policy has been revised more than once.  Note also that an AI tool cannot be listed as an author: authorship requires responsibility for the work, and a tool cannot hold it.
+This is required because it is what journals now require.  Elsevier, the publisher of *Finance Research Letters* whose author guidelines you are following above, asks for a declaration of generative AI use in the writing process on every submission, in that position in the manuscript.  Check the current [guide for authors](https://www.elsevier.com/journals/finance-research-letters/1544-6123/guide-for-authors) for the exact current wording, as the policy has been revised more than once.  Note also that an AI tool cannot be listed as an author: authorship requires responsibility for the work, and a tool cannot hold it.
 
 **This declaration is not graded, and using AI heavily will not lower your score.**  I am not looking for a small number here.  The declaration exists because describing your own process accurately is part of doing research, in the same way that describing your data sources accurately is.  A paper whose declaration says "I used an LLM throughout" and whose analysis is sound will score better than one that claims no AI use and cannot explain its own regressions.
 
 ###  Possible Paper Topic Areas
 
-Below are a set of possible paper topics.  You do not have to choose one of these topics---in fact many of these are simply topics I am interested in but can't pursue for various reasons.  However, reading through these topics should at the very least give you a good idea of the types and breadth of topics you can pursue.
+Below are a set of possible paper topics.  You do not have to choose one of these topics; in fact many of these are simply topics I am interested in but can't pursue for various reasons.  However, reading through these topics should at the very least give you a good idea of the types and breadth of topics you can pursue.
 
 -  [COVID-19]
 -  [Treasuries Exemption from the SLR]
--  [Capital Structure and Lending Policy at US Banks---FDIC Data Set]
--  [Electricity Markets---Real Option Valuation of Power Plants, Renewable Power Integration]
+-  [Capital Structure and Lending Policy at US Banks: FDIC Data Set]
+-  [Electricity Markets: Real Option Valuation of Power Plants, Renewable Power Integration]
 -  [High-Frequency Trading]
 -  [Energy Markets]
 -  [Crypotocurrency Markets]
@@ -322,7 +322,7 @@ You are much more likely to write a good research paper (and receive a higher sc
 
 In the past students would attempt a survey article, but what they handed in was a book report.  Since this is not research they receive a very low score.  Research should add something new and not simply summarize what is out there.  A proper survey article (see Maureen O'Hara's survey of Market Microstructure) will summarize a topic with an extraordinary amount of research and then point out gaps for additional research.  That is the topic is so active that few understand everything going on in it and don't know where to begin.  The survey provides this.  A survey article, arguably, is much harder than an empirical paper.  Only do a survey if you are interested in reading 40+ journal articles and learning everything about a topic.  Lastly, you must cite peer-reviewed research in a journal article. You should not cite newspapers, internet sources, or anything other than peer-reviewed research.
 
-All journals are not the same quality, and some are not reputable.  If you are going to do a survey article you should learn which journals are reputable---see the journals for the research papers I posted.  You will receive a low score if you cite bad journals.
+All journals are not the same quality, and some are not reputable.  If you are going to do a survey article you should learn which journals are reputable; see the journals for the research papers I posted.  You will receive a low score if you cite bad journals.
 
 ### General Notes on Writing Research Papers
 
@@ -383,7 +383,7 @@ Note these are due dates.  I suggest you don't wait until the due date to submit
 
 ## General Notes
 
-- All times referred to in this course are Eastern Standard---unless otherwise indicated.
+- All times referred to in this course are Eastern Standard, unless otherwise indicated.
 - There will be no make up or extra points assignments.
 - Plaigarism will result in prosecution to the fullest extent possible under university rules.
 - You are responsible for material covered in the online discussion, as well as text material.
@@ -409,7 +409,7 @@ An easier, and still interesting, analysis would be to determine the exact date 
 
 ## Banking Analyses
 
--  Were large and regional banks affected differently by the COVID-19 pandemic?  You can use easily-available ETF data for this analysis---a regional bank ETF vs the total banking sector ETF (XLF) which is dominated by the larger banks.
+-  Were large and regional banks affected differently by the COVID-19 pandemic?  You can use easily-available ETF data for this analysis: a regional bank ETF vs the total banking sector ETF (XLF) which is dominated by the larger banks.
 
 I have created this [panel data set](https://github.com/Matt-Brigida/FFIEC_Call_Reports/tree/master/1_querying_data_and_analysis/analyses/panel_data_analysis/full_panel/1_panel_with_full_quarter_date/1_one_panel_all_models) which I [used in this paper](https://github.com/Matt-Brigida/research-public/blob/master/T1_effect_revenue.pdf).  You can use this data set to estimate the relationship between a bank's capital structure and aspects of its loan portfolio or performance.
 
@@ -450,7 +450,7 @@ There are a couple very interesting aspects to cryptocurrencies and cryptocurren
 
 -  An analysis of the extent of asymmetric information in cryptocurrency markets and the effect on market viability.
 
--  An analysis of [Libra](https://libra.org/en-US/wp-content/uploads/sites/23/2019/06/LibraWhitePaper_en_US.pdf)---how does it differ from other currencies and how is it similar? 
+-  An analysis of [Libra](https://libra.org/en-US/wp-content/uploads/sites/23/2019/06/LibraWhitePaper_en_US.pdf): how does it differ from other currencies and how is it similar?
 
 -  A survey of the various trading venues for cryptocurrencies and their derivatives.
 
@@ -488,11 +488,11 @@ The industry with the largest investment in Artificial Intelligence and Machine 
 
 ## Pipeline Risk in Pharma
 
-[This paper](https://www.nber.org/papers/w23344.pdf) and [this summary](https://www.milkeninstitute.org/reports/hedging-pipeline-risk-pharma-fda-swaps-and-annuities) discusses a possible method to reduce pipeline risk---the risk that a potential drug or device is delayed or not approved.  The methods face significant hurdles.  You could write a short paper highlighting why.  Hint: what effect does large amounts of asymmetric information have on market viability?  This paper would be a good for someone interested in a 'qualitative' analysis, however be sure to cite relevant peer reviewed research on market viability.  You are likely to earn a much higher score if you are able to gather relevant data and add an empirical portion.
+[This paper](https://www.nber.org/papers/w23344.pdf) and [this summary](https://www.milkeninstitute.org/reports/hedging-pipeline-risk-pharma-fda-swaps-and-annuities) discusses a possible method to reduce pipeline risk, meaning the risk that a potential drug or device is delayed or not approved.  The methods face significant hurdles.  You could write a short paper highlighting why.  Hint: what effect does large amounts of asymmetric information have on market viability?  This paper would be a good for someone interested in a 'qualitative' analysis, however be sure to cite relevant peer reviewed research on market viability.  You are likely to earn a much higher score if you are able to gather relevant data and add an empirical portion.
 
 ## BRTI Tick Data {#brti}
 
-Below are millisecond data for the Bitcoin Real-Time Index on Jan 3, 2018.  The data are pulled via the IB API.  With data of this type, you can discover interesting features of market data---for example, notice the "last trade" is often outside of the bid/offer.  This is particularly important to understand when trading illiquid contracts, such as some options.  You can left-click your mouse, and drag, to zoom in on subintervals.
+Below are millisecond data for the Bitcoin Real-Time Index on Jan 3, 2018.  The data are pulled via the IB API.  With data of this type, you can discover interesting features of market data.  For example, notice the "last trade" is often outside of the bid/offer.  This is particularly important to understand when trading illiquid contracts, such as some options.  You can left-click your mouse, and drag, to zoom in on subintervals.
 
 Using such data is not necessary in this course, though if you would like to use similar data in your analysis let me know.  I can either pull the data you want for you, or I can request an account for you where you can pull the data.  You can also use a week of millisecond data I have already downloaded.
 
