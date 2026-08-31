@@ -65,9 +65,13 @@ embed_youtube("EFwYLvit9Rs")
 
 Academic dishonesty will not be tolerated in this class. Cheating on quizzes, examinations, and other forms of dishonesty (e.g., plagiarism, collusion, and falsification of data) will be dealt with in a serious and formal manner. The penalty for academic dishonesty in this class will be course failure. That is, any student who is found to be cheating or engaged in other academically dishonest behavior will be failed for this course for this semester. Course withdrawals to avoid such a failure will not be permitted. As a student, you have a responsibility to become familiar with the Academic Honesty Policy found in the Student Rights, Regulations, and Procedures Handbook.
 
-## Course Policy Generative Artificial Intelligence (AI)
+## Course Policy Generative Artificial Intelligence (AI) {#aipolicy}
 
-You may use AI to help you come up with ideas for your research paper, or identify other papers to cite.  You may not use AI, however, to write any portion of your paper.  If any portion of your paper is word-for-word copied from AI output you will receive a 0.  Also all the charts accompanying your empirical analysis should be your own work.
+You may use generative AI (ChatGPT, Claude, and similar tools) in this course however you find it useful---to find a topic, identify papers to cite, draft and edit text, debug code, make charts, or criticize your own work.  I am not going to police which tool you typed into.
+
+There is one condition, and it covers everything: **you are responsible for what you hand in.**  Submitting it makes it yours.  If your paper states a fact, that fact must be true.  If it cites a source, that source must exist and must actually say what you claim it says.  If it reports an empirical result, that result must come from real data that you analyzed, and you must be able to explain how.  "The AI wrote that part" is not a defense---it is a description of how the error got in, not an excuse for it.  Fabricated citations, invented data, and results you cannot reproduce are academic dishonesty under the policy above no matter what produced them.
+
+Two practical consequences.  First, check every reference an LLM hands you.  Fabricated citations remain common, they are trivially easy for me to catch, and they are the single most frequent way students get themselves in trouble with these tools.  Second, be prepared to explain any part of your paper---your data, your methods, and why you made the choices you made.  If you cannot explain your own analysis, that will be apparent, and it will cost you regardless of how the text reads.
 
 ## Online Office Hours
 
@@ -168,14 +172,17 @@ To earn your research paper summary posts you must:
 
 ### Thoughts on AI/ML
 
-I have linked to McKinsey discussion papers on AI.  Often people tend to discuss whether AI will really revolutionize a particular industry.  I would suggest that this discussion is irrelevant, because it is clear from the McKinsey analysis that Accounting and Financial Services firms are making significant investments in the technology.  So we don't need to speculate, but we will rather find out in 10 years or so.
+When I first wrote this section, the interesting question was whether Accounting and Finance firms would really invest in AI.  The McKinsey papers linked above answered that: they did, heavily, and I wrote that we would "find out in 10 years or so" whether it paid off.  Some of those ten years have now passed, so your job is easier and harder than it was.  Easier, because you can look at what actually happened.  Harder, because "AI is going to be big" is no longer an observation worth posting.
 
-But because such large investments are being made by the top Accounting/Finance firms, we should be familiar with the technology, its terms and concepts, and the areas where it will be applied.  So read/skim the linked papers and make a post to the AI/ML discussion board.  You are free to post any observation you wish.  Imagine you are sitting in a department meeting at work, and someone asks what you think of the McKinsey analyses, or your thoughts on AI generally.  A couple types of posts you could make are:
+One distinction to keep straight.  The McKinsey papers describe *predictive* machine learning: models trained on tabular data to score a loan, flag a fraudulent transaction, or forecast a quantity.  That is a different technology from the *generative* models (LLMs) that arrived after those papers were written.  They fail in different ways---a credit model fails by being subtly biased on data you did not examine; an LLM fails by producing fluent text that is wrong.  Firms deploy both, and conflating them is the most common mistake in these discussions.
 
--  Can you think of any additional applications of AI in Accounting and Finance?
--  Do you have any opinions on the impact of AI in the areas listed in the McKinsey analyses?  For example do you think loan origination is a particularly advantageous area to apply AI (or do you think it won't work for some reason)?
--  Do you find any regulatory hurdles in applying AI solutions to a particular area?  For example Congress is presently investigating the effect of AI on loan origination.
--  If you have personally implemented an AI solution (outside of work) feel free to post a description.  For example, in addition to using AI in research, I have also testing using [reinforcement learning for trading](https://doctorj.gitlab.io/sairen/) as a fun project.
+Read/skim the linked material and make a post to the AI/ML discussion board.  Imagine you are in a department meeting and someone asks what you think.  Some directions you could take:
+
+-  Pick one application from the McKinsey papers and assess how it turned out.  Did the predicted value materialize?  What is the evidence?
+-  Where has adoption been *slower* than predicted, and why?  Slow adoption is usually more informative than fast adoption.
+-  What regulatory constraints bind?  Creditworthiness assessment is classified high-risk under the EU AI Act; CFPB Circular 2023-03 requires lenders to give specific adverse-action reasons even when the underlying model is opaque.  Does that change what is worth building?
+-  Where is AI/ML showing up in Accounting and Finance *research* rather than practice?  See [Gu, Kelly and Xiu (2020), "Empirical Asset Pricing via Machine Learning," Review of Financial Studies, 33(5), 2223-2273.](https://scholar.google.com/scholar?q=%22Empirical+Asset+Pricing+via+Machine+Learning%22).  Are the results credible, or is this overfitting with better marketing?
+-  Describe a task where you used an AI tool and it did **not** work, and diagnose why.  I am more interested in the failure modes than the successes---everyone has the successes.
 
 ## Research Paper
 
@@ -275,7 +282,17 @@ Regarding the abstract:
 
 ### Important Note on AI Use
 
-LLMs such as ChaptGPT and Clause are increasingly good at writing sections of research papers (though for now they are unable to complete the empirical analysis).  You may use AI to identify a topic, and even to *help* you write sections of your paper. You may not copy what the AI writes and paste it into your paper however.  Every word of your paper should be your own.  If there is clear evidence you have copied and pasted from an LLM you will receive a 0 on your research paper.
+LLMs such as ChatGPT and Claude are good at writing sections of research papers, and---unlike when I first wrote this note---they can now run an empirical analysis too.  You may use them.  See the [course AI policy](#aipolicy) above for the terms, which are short: you are responsible for what you hand in.
+
+What that means for this assignment specifically.  The original contribution has to be yours---the question you ask, the data you assemble, and the judgment about what the results mean.  An LLM will happily generate a plausible-sounding paper about a question nobody needs answered, using data it did not check, and it will read fine.  That is the failure mode to watch for in your own work, and it is also why I ask you to explain your methods rather than just report them.
+
+#### Declaring Your AI Use
+
+Your paper must include a short **Declaration of AI Use**, placed at the end of the manuscript immediately *before* the reference list.  A few sentences is plenty.  Name the tools you used and what you used them for---for example: "ChatGPT was used to draft and revise portions of the introduction and literature review.  Claude was used to debug the R code that produces Tables 2 and 3.  All results were checked by the author against the source data."  If you did not use AI at all, say that instead.
+
+This is required because it is what journals now require.  Elsevier---the publisher of *Finance Research Letters*, whose author guidelines you are following above---asks for a declaration of generative AI use in the writing process on every submission, in that position in the manuscript.  Check the current [guide for authors](https://www.elsevier.com/journals/finance-research-letters/1544-6123/guide-for-authors) for the exact current wording, as the policy has been revised more than once.  Note also that an AI tool cannot be listed as an author: authorship requires responsibility for the work, and a tool cannot hold it.
+
+**This declaration is not graded, and using AI heavily will not lower your score.**  I am not looking for a small number here.  The declaration exists because describing your own process accurately is part of doing research, in the same way that describing your data sources accurately is.  A paper whose declaration says "I used an LLM throughout" and whose analysis is sound will score better than one that claims no AI use and cannot explain its own regressions.
 
 ###  Possible Paper Topic Areas
 
